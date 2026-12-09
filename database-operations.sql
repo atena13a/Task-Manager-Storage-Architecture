@@ -1,18 +1,18 @@
--- Insert a new user
-INSERT INTO Users (username, password_hash)
-VALUES ('atena', 'sample_hash');
+-- Add a new task
+INSERT INTO Tasks (title, description, priority)
+VALUES ('Complete Project', 'Design storage architecture', 'High');
 
--- Insert a new task
-INSERT INTO Tasks (user_id, title, description, priority)
-VALUES (1, 'Complete Project', 'Design storage architecture', 'High');
-
--- Get all tasks of a user
-SELECT * FROM Tasks
-WHERE user_id = 1;
+-- Display all tasks
+SELECT * FROM Tasks;
 
 -- Update task status
 UPDATE Tasks
 SET status = 'Completed'
+WHERE id = 1;
+
+-- Update task priority
+UPDATE Tasks
+SET priority = 'Low'
 WHERE id = 1;
 
 -- Delete a task
